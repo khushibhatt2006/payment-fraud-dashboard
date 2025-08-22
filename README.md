@@ -1,0 +1,1 @@
+“Spot fraud before it strikes! 🕵️‍♂️ The Payment Fraud Dashboard tracks transactions in real-time, highlights suspicious activity, and gives you the insights you need to keep payments safe and secure—making fraud-fighting both smart and effortless.”
